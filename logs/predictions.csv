@@ -2335,3 +2335,9 @@ distance_km,package_weight_kg,vehicle_type,traffic_level,weather_condition,road_
 30.0,25.0,Electric,Very High,Foggy,Highway,True,0.8631,0.1369,Critical,2026-01-05T13:31:26.879973
 30.0,25.0,Electric,Very High,Foggy,Rural,True,0.8631,0.1369,Critical,2026-01-05T13:31:26.881173
 15.0,1.0,Bike,High,Clear,City,False,0.1235,0.8765,Low,2026-01-05T13:32:14.444446
+10.0,5.0,Van,Medium,Clear,City,True,0.9846,0.0154,Critical,2026-01-20T09:19:33.651828
+10.0,5.0,Van,Low,Clear,City,True,0.867,0.133,Critical,2026-01-20T09:19:46.383215
+10.0,5.0,Van,High,Clear,City,True,0.5735,0.4265,Medium,2026-01-20T09:19:50.718330
+10.0,5.0,Van,High,Clear,Highway,True,0.5735,0.4265,Medium,2026-01-20T09:19:56.087183
+4.98,0.1,Van,High,Clear,Highway,True,0.5466,0.4534,Medium,2026-01-20T09:20:02.979789
+4.98,0.1,Van,Low,Clear,Highway,False,0.036,0.964,Low,2026-01-20T09:20:11.797135

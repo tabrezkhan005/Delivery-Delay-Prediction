@@ -72,9 +72,8 @@ Delivery Delay Prediction/
 
 ## 🛠 Installation
 
-### 1. Clone the repository
+### 1. Open the Project
 ```bash
-git clone <repository-url>
 cd "Delivery Delay Prediction"
 ```
 

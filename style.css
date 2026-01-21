@@ -1,6 +1,238 @@
+/* Light Theme (Default) */
+:root {
+    --primary: #3b82f6;
+    --secondary: #10b981;
+    --accent: #f59e0b;
+    --primary-light: #dbeafe;
+    --secondary-light: #d1fae5;
+    --text-primary: #1f2937;
+    --text-secondary: #4b5563;
+    --border: #e5e7eb;
+    --bg-light: #ffffff;
+    --bg-lighter: #f9fafb;
+}
+
+/* Dark Theme */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #60a5fa;
+        --secondary: #34d399;
+        --accent: #fbbf24;
+        --primary-light: #1e3a8a;
+        --secondary-light: #064e3b;
+        --text-primary: #f3f4f6;
+        --text-secondary: #d1d5db;
+        --border: #374151;
+        --bg-light: #1f2937;
+        --bg-lighter: #111827;
+    }
+}
+
+/* Metric Cards */
 div[data-testid="stMetric"] {
-    background-color: rgba(28, 131, 225, 0.1);
-    border: 1px solid rgba(28, 131, 225, 0.2);
-    padding: 15px;
-    border-radius: 10px;
+    background: linear-gradient(135deg, var(--primary-light), var(--secondary-light));
+    border: 1.5px solid var(--border);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+div[data-testid="stMetric"]:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+/* Metric Label */
+div[data-testid="stMetric"] label {
+    color: var(--secondary) !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px !important;
+    font-size: 12px !important;
+}
+
+/* Section Headers */
+h1, h2, h3 {
+    color: var(--text-primary) !important;
+    font-weight: 700 !important;
+}
+
+h1 {
+    font-size: 32px !important;
+    margin-bottom: 10px !important;
+    color: var(--primary) !important;
+}
+
+h2 {
+    border-left: 4px solid var(--secondary);
+    padding-left: 12px !important;
+    margin-top: 20px !important;
+    font-size: 24px !important;
+}
+
+h3 {
+    font-size: 18px !important;
+    margin-top: 15px !important;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background: var(--bg-light) !important;
+    border-right: 2px solid var(--border) !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {
+    color: var(--text-primary) !important;
+}
+
+/* Radio buttons */
+[data-testid="stRadio"] label {
+    color: var(--text-primary) !important;
+    font-weight: 600 !important;
+}
+
+[data-testid="stRadio"] [role="radio"] {
+    accent-color: var(--primary) !important;
+}
+
+/* Select boxes */
+[data-testid="stSelectbox"] label {
+    color: var(--text-primary) !important;
+    font-weight: 600 !important;
+}
+
+/* Divider styling */
+hr {
+    background: linear-gradient(90deg, transparent, var(--primary), var(--secondary), transparent) !important;
+    border: none !important;
+    height: 2px !important;
+    margin: 20px 0 !important;
+}
+
+/* Tab styling */
+[role="tablist"] button {
+    color: var(--text-secondary) !important;
+    font-weight: 600 !important;
+    border-bottom: 2px solid transparent !important;
+    transition: all 0.3s ease !important;
+}
+
+[role="tablist"] button[aria-selected="true"] {
+    color: var(--primary) !important;
+    border-bottom: 2px solid var(--primary) !important;
+}
+
+[role="tablist"] button:hover {
+    color: var(--secondary) !important;
+}
+
+/* Markdown text styling */
+[data-testid="stMarkdownContainer"] {
+    color: var(--text-primary) !important;
+}
+
+/* Input fields */
+input, textarea, [role="combobox"] {
+    background-color: var(--bg-lighter) !important;
+    border: 1.5px solid var(--border) !important;
+    border-radius: 8px !important;
+    padding: 10px 12px !important;
+    color: var(--text-primary) !important;
+    transition: all 0.3s ease !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: var(--text-secondary) !important;
+    opacity: 0.7 !important;
+}
+
+input:focus, textarea:focus, [role="combobox"]:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+/* Buttons */
+button {
+    background: var(--primary) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+    padding: 10px 20px !important;
+}
+
+button:hover {
+    background: var(--secondary) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    transform: translateY(-1px) !important;
+}
+
+button:active {
+    transform: translateY(0px) !important;
+}
+
+/* Data Table styling */
+[data-testid="stDataFrame"] {
+    background-color: var(--bg-light) !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+}
+
+[data-testid="stDataFrame"] thead {
+    background: linear-gradient(90deg, var(--primary), var(--secondary)) !important;
+}
+
+[data-testid="stDataFrame"] thead th {
+    color: white !important;
+    font-weight: 700 !important;
+    background: inherit !important;
+    padding: 12px !important;
+}
+
+[data-testid="stDataFrame"] tbody td {
+    padding: 10px !important;
+    border-bottom: 1px solid var(--border) !important;
+}
+
+[data-testid="stDataFrame"] tbody tr:hover {
+    background-color: var(--primary-light) !important;
+}
+
+/* Expander styling */
+[data-testid="stExpanderDetails"] {
+    background-color: var(--bg-lighter) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 8px !important;
+    padding: 15px !important;
+}
+
+[data-testid="stExpander"] button {
+    color: var(--text-primary) !important;
+}
+
+/* Column container */
+[data-testid="column"] {
+    background-color: transparent !important;
+}
+
+/* General text */
+body, p {
+    color: var(--text-primary) !important;
+}
+
+/* Streamlit main container */
+.stApp {
+    background-color: var(--bg-lighter) !important;
+}
+
+/* Metric value styling */
+[data-testid="stMetricValue"] {
+    color: var(--primary) !important;
+}
+
+/* Metric delta styling */
+[data-testid="stMetricDelta"] {
+    color: var(--secondary) !important;
 }
